@@ -1,0 +1,370 @@
+{
+  "brand": "Smash & Roll",
+  "common": {
+    "search": "Search",
+    "noResults": "No results",
+    "previous": "Previous",
+    "next": "Next",
+    "viewAll": "View all",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "save": "Save",
+    "close": "Close",
+    "theme": "Theme",
+    "cart": "Cart"
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "location": "Where we are",
+    "about": "About",
+    "cart": "Cart",
+    "login": "Sign in"
+  },
+  "footer": {
+    "tagline": "Craft burgers on the street, from our truck to your line. Track where we are and order by QR.",
+    "menu": "Navigation",
+    "findUs": "Find us",
+    "findUsLine": "Rotating spots across the city",
+    "hoursLine": "Lunch and dinner, Mon–Sun",
+    "openNow": "Open now",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "madeWith": "Made with 🔥 in the truck kitchen",
+    "help": "Help",
+    "privacy": "Privacy"
+  },
+  "days": {
+    "seg": "Monday",
+    "ter": "Tuesday",
+    "qua": "Wednesday",
+    "qui": "Thursday",
+    "sex": "Friday",
+    "sab": "Saturday",
+    "dom": "Sunday"
+  },
+  "tags": {
+    "veg": "Vegetarian",
+    "picante": "Spicy",
+    "novo": "New"
+  },
+  "categories": {
+    "burgers": "Burgers",
+    "porcoes": "Sides",
+    "bebidas": "Drinks",
+    "sobremesas": "Desserts"
+  },
+  "menu": {
+    "title": "Menu",
+    "subtitle": "Pick it, build it your way and order for the counter or pickup.",
+    "searchPlaceholder": "Search the menu...",
+    "allCategories": "All",
+    "add": "Add",
+    "choose": "Build",
+    "from": "from",
+    "added": "{{name}} added to cart",
+    "addForPrice": "Add · {{price}}",
+    "addOnsTitle": "Add-ons",
+    "note": "Notes",
+    "notePlaceholder": "e.g. no onion, well done...",
+    "soldOut": "Sold out",
+    "related": "Goes well with",
+    "notFound": "Item not found",
+    "noResults": "No items found",
+    "noResultsDesc": "Try another search or category.",
+    "addons": {
+      "bacon": "Extra bacon",
+      "cheese": "Extra cheese",
+      "egg": "Egg",
+      "onion": "Caramelized onion",
+      "cheddar": "Extra cheddar",
+      "jalapeno": "Jalapeño",
+      "sauce": "Extra sauce",
+      "scoop": "Ice cream scoop"
+    },
+    "items": {
+      "classic-burger": { "name": "Classic Burger", "desc": "160g blend, cheese, lettuce, tomato and house sauce on a brioche bun." },
+      "cheese-bacon": { "name": "Cheese Bacon", "desc": "160g blend, double cheddar, crispy bacon and smoked mayo." },
+      "double-smash": { "name": "Double Smash", "desc": "Two 90g smash patties, melted cheese and pickles." },
+      "spicy-jalapeno": { "name": "Spicy Jalapeño", "desc": "160g blend, cheddar, jalapeño and house hot sauce." },
+      "veggie-burger": { "name": "Veggie Burger", "desc": "Chickpea and beet patty, cheese and arugula." },
+      "bbq-onion": { "name": "BBQ Onion", "desc": "160g blend, onion rings, bacon and barbecue sauce." },
+      "crispy-chicken": { "name": "Crispy Chicken", "desc": "Crispy breaded chicken, coleslaw and citrus mayo." },
+      "truck-monster": { "name": "Truck Monster", "desc": "Triple blend, cheddar, bacon, egg and jalapeño. Brave only." },
+      "batata-frita": { "name": "French Fries", "desc": "A generous portion of crispy fries with salt and herbs." },
+      "batata-cheddar-bacon": { "name": "Cheddar & Bacon Fries", "desc": "Fries topped with creamy cheddar and chopped bacon." },
+      "onion-rings": { "name": "Onion Rings", "desc": "Crispy breaded onion rings with ranch dip." },
+      "nuggets": { "name": "Nuggets", "desc": "Ten chicken nuggets with your choice of sauce." },
+      "chicken-wings": { "name": "Chicken Wings", "desc": "Buffalo wings served with blue cheese dip." },
+      "mandioca-frita": { "name": "Fried Cassava", "desc": "Boiled then fried cassava, crisp outside and soft inside." },
+      "refrigerante-lata": { "name": "Canned Soda", "desc": "Cold 350ml can. Cola, guaraná or lemon-lime." },
+      "suco-natural": { "name": "Fresh Juice", "desc": "Freshly made fruit juice. Orange, pineapple or passion fruit." },
+      "milkshake-chocolate": { "name": "Chocolate Milkshake", "desc": "Creamy, with real ice cream and whipped cream." },
+      "cerveja-artesanal": { "name": "Craft Beer", "desc": "Cold long neck from a partner brewery." },
+      "agua-mineral": { "name": "Mineral Water", "desc": "500ml bottle, still or sparkling." },
+      "limonada-suica": { "name": "Brazilian Lemonade", "desc": "Blended lime with condensed milk, ice cold." },
+      "brownie-sorvete": { "name": "Brownie with Ice Cream", "desc": "Warm brownie topped with a scoop of vanilla." },
+      "churros": { "name": "Churros", "desc": "Churros filled with dulce de leche and cinnamon." },
+      "petit-gateau": { "name": "Petit Gâteau", "desc": "Chocolate cake with a molten center and ice cream." },
+      "milk-cookie": { "name": "Milk Cookie", "desc": "Giant chocolate chip cookie, still warm." }
+    }
+  },
+  "orderType": {
+    "balcao": "Counter",
+    "retirada": "Pickup"
+  },
+  "orderStatus": {
+    "recebido": "Received",
+    "preparando": "Preparing",
+    "pronto": "Ready",
+    "entregue": "Delivered"
+  },
+  "orderStatusDesc": {
+    "recebido": "We got your order and it's in the queue.",
+    "preparando": "Your order is on the grill.",
+    "pronto": "We called your number! Pick it up at the counter.",
+    "entregue": "Order delivered. Enjoy!"
+  },
+  "cart": {
+    "title": "Your order",
+    "drawerTitle": "Cart",
+    "summary": "Summary",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "empty": "Your cart is empty",
+    "emptyDesc": "Add items from the menu to place an order.",
+    "browseMenu": "Browse menu",
+    "viewCart": "View cart",
+    "customerName": "Your name",
+    "customerPlaceholder": "What should we call you?",
+    "customerHint": "We use your name with the number when calling your order.",
+    "pickupNote": "Pick up at the truck",
+    "counterNote": "Eat on site",
+    "placeOrder": "Place order",
+    "orderPlaced": "Order confirmed! Your number is {{senha}}"
+  },
+  "track": {
+    "title": "Track order",
+    "yourSenha": "Your number",
+    "senhaHint": "Keep an eye on the board and listen for the call.",
+    "orderCode": "Order code",
+    "eta": "~{{min}} min",
+    "statusTitle": "Status",
+    "itemsTitle": "Items",
+    "orderMore": "Order more",
+    "notFound": "Order not found",
+    "notFoundDesc": "Check the order code and try again."
+  },
+  "location": {
+    "badge": "Truck schedule",
+    "title": "Where we are",
+    "subtitle": "The truck rolls around town all week. See where to find us.",
+    "today": "Today",
+    "openMap": "Open in maps",
+    "weekTitle": "This week's schedule"
+  },
+  "home": {
+    "hero": {
+      "badge": "Food truck · Craft burgers",
+      "title": "The best smash burger in town, wherever you are",
+      "subtitle": "Order by QR, track your number and pick it up hot. No line, no wait.",
+      "todayLabel": "Today we're at",
+      "ctaPrimary": "View menu",
+      "ctaSecondary": "Where we are",
+      "statValue": "120k+",
+      "statLabel": "burgers on the grill"
+    },
+    "categories": { "title": "Explore the menu", "subtitle": "From the classic to the monster, there's one for everyone." },
+    "popular": { "title": "Crowd favorites", "subtitle": "The most ordered off the truck." },
+    "how": {
+      "title": "How it works",
+      "step": "Step {{n}}",
+      "browse": { "title": "Scan the QR", "desc": "Open the digital menu right on your phone." },
+      "order": { "title": "Build and order", "desc": "Pick add-ons, pay and confirm." },
+      "pickup": { "title": "Get your number", "desc": "Track the status and grab it when called." }
+    },
+    "cta": { "title": "Hungry?", "subtitle": "Place your order now and get your number in seconds.", "button": "Order now" }
+  },
+  "about": {
+    "title": "Street food made with obsession",
+    "p1": "Smash & Roll started with a flat-top, a van and the urge to make the perfect burger. We roam the city with fresh blend and bread baked the same day.",
+    "p2": "Every smash is pressed to order, every fry is cut on the truck. No shortcuts, nothing frozen — just fire and flavor.",
+    "valuesTitle": "What we believe in",
+    "stats": { "burgers": "Burgers served", "rating": "Avg rating", "spots": "Spots a week", "avgTime": "Avg time" },
+    "values": {
+      "craft": { "title": "Grilled to order", "desc": "Smash pressed fresh, the right way." },
+      "fresh": { "title": "Fresh ingredients", "desc": "Nothing frozen. Cut the same day." },
+      "street": { "title": "Street spirit", "desc": "We come to you, wherever the hunger is." },
+      "care": { "title": "Made with care", "desc": "Fast service and a smile in the line." }
+    }
+  },
+  "auth": {
+    "loginTitle": "Operations access",
+    "loginSubtitle": "Sign in to manage orders and the truck menu.",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Register your food truck and start taking orders.",
+    "email": "Email",
+    "password": "Password",
+    "name": "Your name",
+    "truckName": "Truck name",
+    "loginCta": "Sign in",
+    "registerCta": "Create account",
+    "loggingIn": "Signing in...",
+    "loginSuccess": "Welcome back!",
+    "registerSuccess": "Account created successfully!",
+    "loginError": "Enter your email and password.",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email/password works in this demo.",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?"
+  },
+  "appNav": {
+    "main": "Operation",
+    "manage": "Management",
+    "dashboard": "Dashboard",
+    "orders": "Orders",
+    "menu": "Menu",
+    "location": "Location",
+    "settings": "Settings",
+    "collapse": "Collapse",
+    "viewSite": "View site",
+    "logout": "Sign out",
+    "searchPlaceholder": "Search order, item...",
+    "notifications": "Notifications"
+  },
+  "notifications": {
+    "newOrder": "New order {{name}}",
+    "orderReady": "Order {{name}} ready",
+    "soldOut": "{{name}} marked as sold out"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Hi {{name}} — here's the truck's day so far.",
+    "kpis": {
+      "orders": "Orders today",
+      "sales": "Sales today",
+      "avgTicket": "Avg ticket",
+      "queue": "In queue",
+      "queueHint": "orders not yet delivered"
+    },
+    "todayLocation": "Where the truck is today",
+    "salesTitle": "Sales by hour",
+    "salesLegend": "Sales",
+    "ordersLegend": "Orders",
+    "topTitle": "Best sellers",
+    "soldLegend": "Sold",
+    "recentOrders": "Recent orders",
+    "topRanking": "Item ranking",
+    "unitsSold": "{{count}} sold"
+  },
+  "kds": {
+    "title": "Order queue",
+    "subtitle": "Track and advance orders from the grill to handoff.",
+    "searchPlaceholder": "Search by number, code or customer...",
+    "allTypes": "All",
+    "advanceTo": "Advance to {{status}}",
+    "advanced": "Order {{code}} advanced",
+    "callSenha": "Call number {{senha}}",
+    "called": "Number {{senha}} called!",
+    "emptyColumn": "No orders here",
+    "columns": {
+      "senha": "No.",
+      "code": "Code",
+      "customer": "Customer",
+      "status": "Status",
+      "time": "Time",
+      "total": "Total"
+    }
+  },
+  "manage": {
+    "title": "Menu",
+    "subtitle": "Manage items, prices and availability.",
+    "new": "New item",
+    "newTitle": "New item",
+    "editTitle": "Edit item",
+    "create": "Create",
+    "namePlaceholder": "e.g. Special Smash",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "soldOut": "Sold out",
+    "availableToggle": "Available to order",
+    "toggleSoldOut": "Mark sold out",
+    "markedSoldOut": "Item marked as sold out",
+    "backInStock": "Item available again",
+    "created": "Item created",
+    "updated": "Item updated",
+    "removed": "Item removed",
+    "columns": {
+      "name": "Item",
+      "category": "Category",
+      "price": "Price",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "errors": {
+      "name": "Enter a name.",
+      "price": "Enter a valid price."
+    }
+  },
+  "locationAdmin": {
+    "title": "Location & Schedule",
+    "subtitle": "Set where the truck will be on each day of the week.",
+    "editTitle": "Edit {{day}}",
+    "from": "Opens",
+    "to": "Closes",
+    "mapLabel": "Address / landmark",
+    "saved": "Schedule updated",
+    "columns": {
+      "day": "Day",
+      "place": "Place",
+      "area": "Area",
+      "hours": "Hours"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, the truck and notifications.",
+    "tabs": { "profile": "Profile", "truck": "Truck", "notifications": "Notifications" },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "changePhoto": "Change photo",
+      "save": "Save profile",
+      "saved": "Profile updated"
+    },
+    "truck": {
+      "name": "Truck name",
+      "phone": "Phone",
+      "instagram": "Instagram",
+      "avgPrep": "Avg prep time (min)",
+      "pixKey": "Pix key",
+      "saved": "Truck details updated"
+    },
+    "notifications": {
+      "newOrders": "New orders",
+      "newOrdersDesc": "Notify when an order enters the queue.",
+      "ready": "Order ready",
+      "readyDesc": "Notify when an order is ready to call.",
+      "daily": "Daily summary",
+      "dailyDesc": "Receive the day's sales close.",
+      "marketing": "Updates",
+      "marketingDesc": "Tips and platform news.",
+      "saved": "Preferences saved"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The path you followed doesn't exist — maybe the truck moved spots.",
+    "home": "Home",
+    "menu": "Menu"
+  },
+  "cookie": {
+    "title": "Fancy a cookie?",
+    "desc": "We use cookies to improve your experience.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}

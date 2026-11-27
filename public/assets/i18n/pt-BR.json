@@ -1,0 +1,370 @@
+{
+  "brand": "Smash & Roll",
+  "common": {
+    "search": "Buscar",
+    "noResults": "Nenhum resultado",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "viewAll": "Ver tudo",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "close": "Fechar",
+    "theme": "Tema",
+    "cart": "Carrinho"
+  },
+  "nav": {
+    "home": "Início",
+    "menu": "Cardápio",
+    "location": "Onde estamos",
+    "about": "Sobre",
+    "cart": "Carrinho",
+    "login": "Entrar"
+  },
+  "footer": {
+    "tagline": "Hambúrgueres artesanais na rua, do nosso truck pra sua fila. Acompanhe onde estamos e peça pelo QR.",
+    "menu": "Navegação",
+    "findUs": "Onde nos achar",
+    "findUsLine": "Rodízio de pontos em São Paulo",
+    "hoursLine": "Almoço e jantar, seg–dom",
+    "openNow": "Aberto agora",
+    "contact": "Contato",
+    "rights": "Todos os direitos reservados.",
+    "madeWith": "Feito com 🔥 na cozinha do truck",
+    "help": "Ajuda",
+    "privacy": "Privacidade"
+  },
+  "days": {
+    "seg": "Segunda",
+    "ter": "Terça",
+    "qua": "Quarta",
+    "qui": "Quinta",
+    "sex": "Sexta",
+    "sab": "Sábado",
+    "dom": "Domingo"
+  },
+  "tags": {
+    "veg": "Vegetariano",
+    "picante": "Picante",
+    "novo": "Novo"
+  },
+  "categories": {
+    "burgers": "Burgers",
+    "porcoes": "Porções",
+    "bebidas": "Bebidas",
+    "sobremesas": "Sobremesas"
+  },
+  "menu": {
+    "title": "Cardápio",
+    "subtitle": "Escolha, monte do seu jeito e peça pelo balcão ou retirada.",
+    "searchPlaceholder": "Buscar no cardápio...",
+    "allCategories": "Tudo",
+    "add": "Adicionar",
+    "choose": "Montar",
+    "from": "a partir de",
+    "added": "{{name}} adicionado ao carrinho",
+    "addForPrice": "Adicionar · {{price}}",
+    "addOnsTitle": "Adicionais",
+    "note": "Observação",
+    "notePlaceholder": "Ex: sem cebola, ponto da carne...",
+    "soldOut": "Esgotado",
+    "related": "Combina com",
+    "notFound": "Item não encontrado",
+    "noResults": "Nenhum item encontrado",
+    "noResultsDesc": "Tente outra busca ou categoria.",
+    "addons": {
+      "bacon": "Bacon extra",
+      "cheese": "Queijo extra",
+      "egg": "Ovo",
+      "onion": "Cebola caramelizada",
+      "cheddar": "Cheddar extra",
+      "jalapeno": "Jalapeño",
+      "sauce": "Molho extra",
+      "scoop": "Bola de sorvete"
+    },
+    "items": {
+      "classic-burger": { "name": "Classic Burger", "desc": "Blend 160g, queijo, alface, tomate e molho da casa no pão brioche." },
+      "cheese-bacon": { "name": "Cheese Bacon", "desc": "Blend 160g, cheddar duplo, bacon crocante e maionese defumada." },
+      "double-smash": { "name": "Double Smash", "desc": "Dois smashes de 90g, queijo prato derretido e picles." },
+      "spicy-jalapeno": { "name": "Spicy Jalapeño", "desc": "Blend 160g, cheddar, jalapeño e molho picante artesanal." },
+      "veggie-burger": { "name": "Veggie Burger", "desc": "Hambúrguer de grão-de-bico e beterraba, queijo e rúcula." },
+      "bbq-onion": { "name": "BBQ Onion", "desc": "Blend 160g, anéis de cebola, bacon e molho barbecue." },
+      "crispy-chicken": { "name": "Crispy Chicken", "desc": "Frango empanado crocante, coleslaw e maionese cítrica." },
+      "truck-monster": { "name": "Truck Monster", "desc": "Triplo blend, cheddar, bacon, ovo e jalapeño. Só pros corajosos." },
+      "batata-frita": { "name": "Batata Frita", "desc": "Porção generosa de batatas crocantes com sal e ervas." },
+      "batata-cheddar-bacon": { "name": "Batata Cheddar & Bacon", "desc": "Batatas cobertas com cheddar cremoso e bacon picado." },
+      "onion-rings": { "name": "Onion Rings", "desc": "Anéis de cebola empanados e crocantes, com molho ranch." },
+      "nuggets": { "name": "Nuggets", "desc": "Dez nuggets de frango com molho à escolha." },
+      "chicken-wings": { "name": "Chicken Wings", "desc": "Asinhas ao molho buffalo, acompanha molho azul." },
+      "mandioca-frita": { "name": "Mandioca Frita", "desc": "Mandioca cozida e frita, sequinha por fora e macia por dentro." },
+      "refrigerante-lata": { "name": "Refrigerante Lata", "desc": "Lata 350ml gelada. Cola, guaraná ou limão." },
+      "suco-natural": { "name": "Suco Natural", "desc": "Suco da fruta, feito na hora. Laranja, abacaxi ou maracujá." },
+      "milkshake-chocolate": { "name": "Milkshake de Chocolate", "desc": "Cremoso, com sorvete de verdade e chantilly." },
+      "cerveja-artesanal": { "name": "Cerveja Artesanal", "desc": "Long neck gelada de cervejaria parceira." },
+      "agua-mineral": { "name": "Água Mineral", "desc": "Garrafa 500ml, com ou sem gás." },
+      "limonada-suica": { "name": "Limonada Suíça", "desc": "Limão batido com leite condensado, bem geladinha." },
+      "brownie-sorvete": { "name": "Brownie com Sorvete", "desc": "Brownie quentinho com bola de sorvete de creme." },
+      "churros": { "name": "Churros", "desc": "Churros recheados com doce de leite e canela." },
+      "petit-gateau": { "name": "Petit Gâteau", "desc": "Bolinho de chocolate com centro derretido e sorvete." },
+      "milk-cookie": { "name": "Milk Cookie", "desc": "Cookie gigante com gotas de chocolate, ainda morno." }
+    }
+  },
+  "orderType": {
+    "balcao": "Balcão",
+    "retirada": "Retirada"
+  },
+  "orderStatus": {
+    "recebido": "Recebido",
+    "preparando": "Preparando",
+    "pronto": "Pronto",
+    "entregue": "Entregue"
+  },
+  "orderStatusDesc": {
+    "recebido": "Recebemos seu pedido e ele entrou na fila.",
+    "preparando": "Seu pedido está sendo montado na chapa.",
+    "pronto": "Chamamos sua senha! Retire no balcão.",
+    "entregue": "Pedido entregue. Bom apetite!"
+  },
+  "cart": {
+    "title": "Seu pedido",
+    "drawerTitle": "Carrinho",
+    "summary": "Resumo",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "empty": "Carrinho vazio",
+    "emptyDesc": "Adicione itens do cardápio para fazer o pedido.",
+    "browseMenu": "Ver cardápio",
+    "viewCart": "Ver carrinho",
+    "customerName": "Seu nome",
+    "customerPlaceholder": "Como te chamamos?",
+    "customerHint": "Usamos seu nome junto com a senha ao chamar o pedido.",
+    "pickupNote": "Retirar no truck",
+    "counterNote": "Comer no local",
+    "placeOrder": "Fazer pedido",
+    "orderPlaced": "Pedido confirmado! Sua senha é {{senha}}"
+  },
+  "track": {
+    "title": "Acompanhar pedido",
+    "yourSenha": "Sua senha",
+    "senhaHint": "Fique de olho no painel e ouça a chamada.",
+    "orderCode": "Código do pedido",
+    "eta": "~{{min}} min",
+    "statusTitle": "Status",
+    "itemsTitle": "Itens",
+    "orderMore": "Pedir mais",
+    "notFound": "Pedido não encontrado",
+    "notFoundDesc": "Confira o código do pedido e tente novamente."
+  },
+  "location": {
+    "badge": "Agenda do truck",
+    "title": "Onde estamos",
+    "subtitle": "O truck roda a cidade durante a semana. Veja onde nos encontrar.",
+    "today": "Hoje",
+    "openMap": "Abrir no mapa",
+    "weekTitle": "Agenda da semana"
+  },
+  "home": {
+    "hero": {
+      "badge": "Food truck · Burgers artesanais",
+      "title": "O melhor smash burger da cidade, onde você estiver",
+      "subtitle": "Peça pelo QR, acompanhe sua senha e retire quentinho. Sem fila, sem espera.",
+      "todayLabel": "Hoje estamos em",
+      "ctaPrimary": "Ver cardápio",
+      "ctaSecondary": "Onde estamos",
+      "statValue": "120k+",
+      "statLabel": "burgers na chapa"
+    },
+    "categories": { "title": "Explore o cardápio", "subtitle": "Do clássico ao monstro, tem pra todo mundo." },
+    "popular": { "title": "Os queridinhos", "subtitle": "Os mais pedidos do truck." },
+    "how": {
+      "title": "Como funciona",
+      "step": "Passo {{n}}",
+      "browse": { "title": "Escaneie o QR", "desc": "Abra o cardápio digital direto no celular." },
+      "order": { "title": "Monte e peça", "desc": "Escolha adicionais, pague e confirme." },
+      "pickup": { "title": "Pegue sua senha", "desc": "Acompanhe o status e retire quando chamar." }
+    },
+    "cta": { "title": "Bateu a fome?", "subtitle": "Faça seu pedido agora e pegue sua senha em segundos.", "button": "Pedir agora" }
+  },
+  "about": {
+    "title": "Comida de rua feita com obsessão",
+    "p1": "O Smash & Roll nasceu de uma chapa, uma kombi e a vontade de fazer o burger perfeito. Rodamos São Paulo levando blend fresco e pão assado no dia.",
+    "p2": "Cada smash é prensado na hora, cada batata é cortada no truck. Sem atalho, sem congelado — só fogo e sabor.",
+    "valuesTitle": "No que a gente acredita",
+    "stats": { "burgers": "Burgers servidos", "rating": "Nota média", "spots": "Pontos na semana", "avgTime": "Tempo médio" },
+    "values": {
+      "craft": { "title": "Feito na chapa", "desc": "Smash prensado na hora, do jeito certo." },
+      "fresh": { "title": "Ingrediente fresco", "desc": "Nada congelado. Tudo cortado no dia." },
+      "street": { "title": "Espírito de rua", "desc": "A gente vai até você, onde a fome estiver." },
+      "care": { "title": "Feito com carinho", "desc": "Atendimento rápido e sorriso na fila." }
+    }
+  },
+  "auth": {
+    "loginTitle": "Acesso da operação",
+    "loginSubtitle": "Entre para gerenciar pedidos e o cardápio do truck.",
+    "registerTitle": "Criar conta",
+    "registerSubtitle": "Cadastre seu food truck e comece a receber pedidos.",
+    "email": "E-mail",
+    "password": "Senha",
+    "name": "Seu nome",
+    "truckName": "Nome do truck",
+    "loginCta": "Entrar",
+    "registerCta": "Criar conta",
+    "loggingIn": "Entrando...",
+    "loginSuccess": "Bem-vindo de volta!",
+    "registerSuccess": "Conta criada com sucesso!",
+    "loginError": "Informe e-mail e senha.",
+    "demoTitle": "Conta demo",
+    "demoHint": "Qualquer e-mail/senha funciona neste demo.",
+    "noAccount": "Ainda não tem conta?",
+    "haveAccount": "Já tem conta?"
+  },
+  "appNav": {
+    "main": "Operação",
+    "manage": "Gestão",
+    "dashboard": "Painel",
+    "orders": "Pedidos",
+    "menu": "Cardápio",
+    "location": "Localização",
+    "settings": "Configurações",
+    "collapse": "Recolher",
+    "viewSite": "Ver site",
+    "logout": "Sair",
+    "searchPlaceholder": "Buscar pedido, item...",
+    "notifications": "Notificações"
+  },
+  "notifications": {
+    "newOrder": "Novo pedido {{name}}",
+    "orderReady": "Pedido {{name}} pronto",
+    "soldOut": "{{name}} marcado como esgotado"
+  },
+  "dashboard": {
+    "title": "Painel",
+    "welcome": "Olá, {{name}} — eis o movimento do truck hoje.",
+    "kpis": {
+      "orders": "Pedidos hoje",
+      "sales": "Vendas hoje",
+      "avgTicket": "Ticket médio",
+      "queue": "Na fila",
+      "queueHint": "pedidos ainda não entregues"
+    },
+    "todayLocation": "Onde o truck está hoje",
+    "salesTitle": "Vendas por hora",
+    "salesLegend": "Vendas",
+    "ordersLegend": "Pedidos",
+    "topTitle": "Mais vendidos",
+    "soldLegend": "Vendidos",
+    "recentOrders": "Pedidos recentes",
+    "topRanking": "Ranking de itens",
+    "unitsSold": "{{count}} vendidos"
+  },
+  "kds": {
+    "title": "Fila de pedidos",
+    "subtitle": "Acompanhe e avance os pedidos da chapa até a entrega.",
+    "searchPlaceholder": "Buscar por senha, código ou cliente...",
+    "allTypes": "Todos",
+    "advanceTo": "Avançar p/ {{status}}",
+    "advanced": "Pedido {{code}} avançado",
+    "callSenha": "Chamar senha {{senha}}",
+    "called": "Senha {{senha}} chamada!",
+    "emptyColumn": "Nenhum pedido aqui",
+    "columns": {
+      "senha": "Senha",
+      "code": "Código",
+      "customer": "Cliente",
+      "status": "Status",
+      "time": "Hora",
+      "total": "Total"
+    }
+  },
+  "manage": {
+    "title": "Cardápio",
+    "subtitle": "Gerencie itens, preços e disponibilidade.",
+    "new": "Novo item",
+    "newTitle": "Novo item",
+    "editTitle": "Editar item",
+    "create": "Criar",
+    "namePlaceholder": "Ex: Smash Especial",
+    "available": "Disponível",
+    "unavailable": "Indisponível",
+    "soldOut": "Esgotado",
+    "availableToggle": "Disponível para pedido",
+    "toggleSoldOut": "Marcar esgotado",
+    "markedSoldOut": "Item marcado como esgotado",
+    "backInStock": "Item disponível novamente",
+    "created": "Item criado",
+    "updated": "Item atualizado",
+    "removed": "Item removido",
+    "columns": {
+      "name": "Item",
+      "category": "Categoria",
+      "price": "Preço",
+      "status": "Status",
+      "actions": "Ações"
+    },
+    "errors": {
+      "name": "Informe o nome.",
+      "price": "Informe um preço válido."
+    }
+  },
+  "locationAdmin": {
+    "title": "Localização & Agenda",
+    "subtitle": "Defina onde o truck vai estar em cada dia da semana.",
+    "editTitle": "Editar {{day}}",
+    "from": "Abre",
+    "to": "Fecha",
+    "mapLabel": "Endereço / referência",
+    "saved": "Agenda atualizada",
+    "columns": {
+      "day": "Dia",
+      "place": "Local",
+      "area": "Bairro",
+      "hours": "Horário"
+    }
+  },
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Gerencie seu perfil, o truck e as notificações.",
+    "tabs": { "profile": "Perfil", "truck": "Truck", "notifications": "Notificações" },
+    "profile": {
+      "name": "Nome",
+      "email": "E-mail",
+      "role": "Função",
+      "changePhoto": "Trocar foto",
+      "save": "Salvar perfil",
+      "saved": "Perfil atualizado"
+    },
+    "truck": {
+      "name": "Nome do truck",
+      "phone": "Telefone",
+      "instagram": "Instagram",
+      "avgPrep": "Tempo médio de preparo (min)",
+      "pixKey": "Chave Pix",
+      "saved": "Dados do truck atualizados"
+    },
+    "notifications": {
+      "newOrders": "Novos pedidos",
+      "newOrdersDesc": "Avisar quando um pedido entrar na fila.",
+      "ready": "Pedido pronto",
+      "readyDesc": "Avisar quando um pedido ficar pronto para chamar.",
+      "daily": "Resumo diário",
+      "dailyDesc": "Receber o fechamento de vendas do dia.",
+      "marketing": "Novidades",
+      "marketingDesc": "Dicas e novidades da plataforma.",
+      "saved": "Preferências salvas"
+    }
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "desc": "O caminho que você seguiu não existe — talvez o truck tenha mudado de lugar.",
+    "home": "Início",
+    "menu": "Cardápio"
+  },
+  "cookie": {
+    "title": "Curte um cookie?",
+    "desc": "Usamos cookies para melhorar sua experiência.",
+    "policy": "Política de privacidade",
+    "accept": "Aceitar",
+    "decline": "Recusar"
+  }
+}
